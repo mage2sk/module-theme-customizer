@@ -4,6 +4,8 @@ Theme Customizer (`Panth_ThemeCustomizer`) adds admin settings for the storefron
 
 Product page: [Magento 2 Theme Customizer](https://kishansavaliya.com/magento-2-theme-customizer.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Body Font and Heading Font selectors with 20 Google Fonts plus "System Fonts" and "System Default" options, and a Load Google Fonts switch (default No) that controls whether the selected Google fonts are requested from fonts.googleapis.com.
