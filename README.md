@@ -186,7 +186,7 @@ Saved settings stay in `core_config_data` under the paths `theme_customizer/%` a
 ## Support
 
 - Product page: [Magento 2 Theme Customizer](https://kishansavaliya.com/magento-2-theme-customizer.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [mage2sk/module-theme-customizer/issues](https://github.com/mage2sk/module-theme-customizer/issues)
 
