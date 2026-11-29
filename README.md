@@ -190,6 +190,10 @@ Saved settings stay in `core_config_data` under the paths `theme_customizer/%` a
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [mage2sk/module-theme-customizer/issues](https://github.com/mage2sk/module-theme-customizer/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 See [USER_GUIDE.md](USER_GUIDE.md).
