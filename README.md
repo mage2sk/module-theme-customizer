@@ -25,14 +25,14 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.8 |
 | Adobe Commerce | 2.4.4 to 2.4.8 |
-| PHP | 8.1, 8.2, 8.3, 8.4 |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 |
 | Themes | Hyva (Panth `Panth/Infotech` child theme for the header settings and the Tailwind build), Luma-based themes (top bar, header icons, LESS styling) |
 
 Composer constraints: `magento/framework` ^103.0, `magento/module-backend` ^102.0, `magento/module-config` ^101.2, `magento/module-customer` ^103.0, `magento/module-store` ^101.1, `magento/module-theme` ^101.1.
 
 ## Requirements
 
-- Magento 2.4.4 to 2.4.8 and PHP 8.1 to 8.4.
+- Magento 2.4.4 to 2.4.8 and PHP 8.1 to 8.5.
 - `mage2kishan/module-core` ^1.0 (`Panth_Core`), installed by Composer.
 - For the Tailwind build only: Node.js and npm on the server, and a Hyva child theme with a `web/tailwind` directory containing a `package.json` with a `build` script. Google Fonts, Custom CSS and the header settings do not need Node.js.
 
